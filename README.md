@@ -4,9 +4,9 @@
 
 **Accepted at AAAI 2027 (Main Track)**
 
-Yi Wang<sup>*</sup>, Renjun Wu<sup>*</sup>, Jinyan Liu, Xuesong Li<sup>†</sup><br />
+Yi Wang<sup>&#42;</sup>, Renjun Wu<sup>&#42;</sup>, Jinyan Liu, Xuesong Li<sup>†</sup><br />
 Beijing Institute of Technology<br />
-<sub><sup>*</sup> Equal contribution &nbsp; · &nbsp; <sup>†</sup> Corresponding author</sub>
+<sub><sup>&#42;</sup> Equal contribution &nbsp; · &nbsp; <sup>†</sup> Corresponding author</sub>
 
 [🌐 **Project Page**](https://icr-lab.github.io/ViTaR/) &nbsp;&nbsp;|&nbsp;&nbsp; [📄 **arXiv**](https://arxiv.org/abs/XXXX.XXXXX) &nbsp;&nbsp;|&nbsp;&nbsp; [🎥 **Video**](https://www.youtube.com/watch?v=VIDEO_ID)
 
